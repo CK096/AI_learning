@@ -207,5 +207,3 @@ print(response.json())
 **核心理解：**
 
 HTTP Method 决定请求要执行什么操作，Headers 提供身份验证和其他通信信息，JSON Body 则负责传递实际数据。
-
-:::
